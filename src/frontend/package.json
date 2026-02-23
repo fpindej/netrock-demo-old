@@ -19,7 +19,7 @@
 		"@eslint/compat": "^1.4.0",
 		"@eslint/js": "^9.39.1",
 		"@inlang/paraglide-js": "^2.11.0",
-		"@lucide/svelte": "^0.564.0",
+		"@lucide/svelte": "^0.575.0",
 		"@sveltejs/adapter-node": "^5.5.3",
 		"@sveltejs/kit": "^2.51.0",
 		"@sveltejs/vite-plugin-svelte": "^6.2.4",
@@ -43,7 +43,7 @@
 	},
 	"dependencies": {
 		"@internationalized/date": "^3.11.0",
-		"bits-ui": "^2.15.5",
+		"bits-ui": "^2.16.2",
 		"clsx": "^2.1.1",
 		"flag-icons": "^7.5.0",
 		"openapi-fetch": "^0.17.0",
